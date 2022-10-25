@@ -3,6 +3,6 @@
 * [Funcionamiento](Funcionamiento)
 * [Arquitectura](Arquitectura)
 * [Análisis de Capacidad](Análisis-de-capacidad)
-* [Release V.1.0]
+* [Release V.1.0](https://github.com/AAlbaB/Cloud_Conversion/releases/tag/V.1.0)
 * [Video sustentación](Videos-demostración)
 * [Tecnologías & SLAS Linkedin](Tecnologías-&-SLAS---Linkedin)
