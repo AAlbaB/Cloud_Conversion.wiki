@@ -5,8 +5,8 @@
 4. Los comando y consultas se pueden ejecutar a través de la siguiente dirección .
 
 ## Comandos y Consultas desde la API.
-1. Creación de un usuario POST: ```/auth/signup```
-2. Ingreso de usuario POST: ```/auth/login```
+1. Creación de un usuario: POST ```/auth/signup```
+2. Ingreso de usuario: POST ```/auth/login```
 3. Ver todas las tareas de un usuario: GET ```/api/tasks```
 4. Crear una tarea de un usuario: POST ```/api/tasks```
 5. Ver una tarea específica: GET ```/api/tasks/<int:id_task>```
