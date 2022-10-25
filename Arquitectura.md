@@ -1,7 +1,7 @@
 ## Arquitectura de la API REST
 
 ### 1. Modelo de Contexto:
-![Contexto](https://user-images.githubusercontent.com/98713358/197654483-dc16a584-26d0-481f-b0ac-7c92a22f7367.jpeg)
+![image](https://user-images.githubusercontent.com/98669202/197680930-98539b3b-5803-4a8c-8a4d-75162bbc5ba7.png)
 
 ### 2. Modelo de Dominio:
 ![Dominio](https://user-images.githubusercontent.com/98713358/197654526-6b5cdcc0-fe86-47e9-a81d-fc441554fbab.jpeg)
