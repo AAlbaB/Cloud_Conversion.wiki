@@ -1,5 +1,5 @@
 ## API para la aplicación Cloud_Conversion.
-1. La API se puede utilizar en cualquier aplicación o manejador de APIs, se sugiere la utilización de postman. <br>
+1. La API se puede utilizar en cualquier aplicación o manejador de APIs, se sugiere la utilización de POSTMAN. <br>
 2. La API se encuentra instalada y configurada en una máquina virtual que se encuentra en el siguiente URL:  <br>
 3. Para el funcionamiento de la máquina virtual se debe seguir los pasos que se encuentran en el archivo README.md en la raíz del proyecto.
 4. Los comando y consultas se pueden ejecutar a través de la siguiente dirección .
