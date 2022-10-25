@@ -1,5 +1,3 @@
-## Instalación de la API
-
 # Despliegue Maquina Virtual:
 Se deben realizar los siguientes pasos para el despliegue de la maquina virtual
 
