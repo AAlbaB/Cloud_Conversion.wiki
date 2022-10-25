@@ -1,4 +1,4 @@
-### Entrega 1 - APLICACIONES WEB ESCALABLES EN UN ENTORNO TRADICIONAL
+### Entrega 1 
 * [Instalación](Instalación)
 * [Funcionamiento](Funcionamiento)
 * [Arquitectura](Arquitectura)
