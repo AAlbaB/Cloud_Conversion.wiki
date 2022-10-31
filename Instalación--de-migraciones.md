@@ -53,7 +53,7 @@
 - Numero CPUs: 1
 - Almacenamiento: 10 GB
 - Memoria Ram: 614 MiB
-2. Ejecutamos las instalaciones que aparecen el README.
+2. Ejecutamos las instalaciones que aparecen el [README.](https://github.com/AAlbaB/Cloud_Conversion#readme)
 3. Clonar el repo `https://github.com/AAlbaB/Cloud_Conversion` y pararse en Backend
 4. Instalar el entorno virtual y activarlo mediante los siguiente comandos:
 - `python3 -m venv venv`
@@ -70,7 +70,7 @@
 - Almacenamiento: 10 GB
 - Memoria Ram: 614 MiB
 
-2. Ejecutamos las instalaciones que aparecen el README.
+2. Ejecutamos las instalaciones que aparecen el [README.](https://github.com/AAlbaB/Cloud_Conversion#readme)
 3. Clonar el repo `https://github.com/AAlbaB/Cloud_Conversion` y pararse en Backend
 4. Instalar el entorno virtual y activarlo mediante los siguiente comandos:
 - `python3 -m venv venv`
