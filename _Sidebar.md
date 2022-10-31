@@ -9,3 +9,8 @@
 
 ### Entrega 2 
 * [Instalación](Instalación--de-migraciones)
+* [Funcionamiento](Funcionamiento-entrega-dos)
+* [Arquitectura]
+* [Análisis de Capacidad]
+* [Release V.2.0]
+* [Video sustentación]
