@@ -11,6 +11,6 @@
 * [Instalación](Instalación--de-migraciones)
 * [Funcionamiento](Funcionamiento-entrega-dos)
 * [Arquitectura]
-* [Análisis de Capacidad]
+* [Análisis de Capacidad](Analisis-de-capacidad-2)
 * [Release V.2.0]
 * [Video sustentación]
