@@ -18,7 +18,7 @@
 ### Entrega 3
 * [Instalación](Instalación-de-Autoescalado-Web-Server)
 * [Funcionamiento](Funcionamiento-entrega-tres)
-* [Arquitectura](Arquitectura-entrega-numero-tres)
+* [Arquitectura](Arquitectura-Entrega-3)
 * [Análisis de Capacidad](Análisis-de-capacidad-entrega-tres)
 * [Release V.3.0]
 * [Video sustentación](Video-sustentación-tres)
