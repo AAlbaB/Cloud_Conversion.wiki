@@ -20,7 +20,7 @@
 * [Funcionamiento](Funcionamiento-entrega-tres)
 * [Arquitectura](Arquitectura-Entrega-3)
 * [Análisis de Capacidad](Análisis-de-capacidad-entrega-tres)
-* [Release V.3.0]
+* [Release V.3.0](https://github.com/AAlbaB/Cloud_Conversion/releases/tag/V.3.0)
 * [Video sustentación](Video-sustentación-tres)
 
 
