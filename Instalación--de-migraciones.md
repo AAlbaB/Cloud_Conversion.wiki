@@ -1,5 +1,5 @@
 # SQL CLOUD
-1. Se crea una instancia de Cloud SQL **postgres-g4563** con la siguientes caracteristicas:
+1. Se crea una instancia de Cloud SQL **postgres-g4563** con la siguientes características:
 - CPU virtuales: 2
 - Memoria: 8 GB
 - Almacenamiento de SSD: 100 GB
@@ -12,7 +12,7 @@
 
 # NFS:
 ### Server
-1. Se crea una nueva instancia  **file-server** con las siguientes caracteristicas: 
+1. Se crea una nueva instancia  **file-server** con las siguientes características: 
 - Tipo de máquina: f1-micro
 - Plataforma de CPU Intel Haswell
 - Numero CPUs: 1
@@ -47,7 +47,7 @@
 
 
 # Worker:
-1. Se  crea una nueva instancia **worker** con las siguientes caracteristicas:
+1. Se  crea una nueva instancia **worker** con las siguientes características:
 - Tipo de máquina: f1-micro
 - Plataforma de CPU Intel Haswell
 - Numero CPUs: 1
@@ -67,7 +67,7 @@
 8. Ejecutar celery con: `celery -A tareas worker -B -l info` 
 
 # Web Server
-1. Se crear una nueva instancia **web-server** con las siguientes caracteristicas:
+1. Se crear una nueva instancia **web-server** con las siguientes características:
 - Tipo de máquina: f1-micro
 - Plataforma de CPU Intel Haswell
 - Numero CPUs: 1
@@ -107,5 +107,7 @@
 13. Ejecutamos los siguientes comandos 
 - `sudo ufw delete allow 5000`
 - `sudo ufw allow 'Nginx Full'`
+
+**Nota:** Para visualizar correctamente el código de la aplicación, se debe visualizar el repositorio en el [Tag V.2.0](https://github.com/AAlbaB/Cloud_Conversion/tree/V.2.0)
 
 
