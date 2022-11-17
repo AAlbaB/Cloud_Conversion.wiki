@@ -1,5 +1,7 @@
 # Pasos para el escalamiento del Web Server a GCP
-En los siguientes pasos se encontrara el detalle de los pasos a seguir para que cada una de las instancias y recursos usados en GCP funcionen adecuadamente
+En los siguientes pasos se encontrara el detalle de los pasos a seguir para que cada una de las instancias y recursos usados en GCP funcionen adecuadamente.
+
+**Nota:** Para visualizar correctamente el código de la aplicación, se debe visualizar el repositorio en el [Tag V.3.0](https://github.com/AAlbaB/Cloud_Conversion/tree/V.3.0)
 
 ## Cloud SQL
 1. Se crea una instancia de Cloud SQL **postgres-8705** con las siguientes características:
@@ -14,28 +16,28 @@ En los siguientes pasos se encontrara el detalle de los pasos a seguir para que 
 
 ## Cloud storage
 1. Se crea un nuevo bucket **misonube** para almacenar los archivos originales y convertidos de la aplicación:
--	Location: us-central1
--	Storage class: Estándar
--	Acceso público por internet
--	Sin protección
-2.	Dentro del bucket hay dos carpetas: convertido y originales para almacenar los archivos correspondientes.
-3.	La sincronización y modificaciones pertinentes para que se almacenen archivos, están implícitamente en el código de la aplicación
+- Location: us-central1
+- Storage class: Estándar
+- Acceso público por internet
+- Sin protección
+2. Dentro del bucket hay dos carpetas: convertido y originales para almacenar los archivos correspondientes.
+3. La sincronización y modificaciones pertinentes para que se almacenen archivos, están implícitamente en el código de la aplicación
 
 
 ## Firewall rules
-1.	Se creo la regla **default-allow-http** con las siguientes características:
--	Name: default-allow-http
--	Priority: 1000
--	Target tags: http-server
--	Ip ranges: 0.0.0.0/0
--	Protocols and port: all
+1. Se creo la regla **default-allow-http** con las siguientes características:
+- Name: default-allow-http
+- Priority: 1000
+- Target tags: http-server
+- Ip ranges: 0.0.0.0/0
+- Protocols and port: all
 
-2.	Se creo la regla **default-allow-https** con las siguientes características:
--	Name: default-allow-https
--	Priority: 1000
--	Target tags: https-server
--	Ip ranges: 0.0.0.0/0
--	Protocols and port: all
+2. Se creo la regla **default-allow-https** con las siguientes características:
+- Name: default-allow-https
+- Priority: 1000
+- Target tags: https-server
+- Ip ranges: 0.0.0.0/0
+- Protocols and port: all
 
 ## Worker
 1. Se crea una nueva instancia **worker-cloud** con las siguientes características:
@@ -48,7 +50,7 @@ En los siguientes pasos se encontrara el detalle de los pasos a seguir para que 
 - Para Firewalls se debe habilitar: Allow HTTP traffic y Allow HTTPS traffic
 - Network tags agregar: http-server y https-server
 - En la sección Access scopes: Seleccionar **Set Access for each API** y habilitar manualmente todo.
-2. Ejecutamos las instalaciones que aparecen el [README.](https://github.com/AAlbaB/Cloud_Conversion/blob/main/README.md)
+2. Ejecutamos las instalaciones que aparecen el [README.](https://github.com/AAlbaB/Cloud_Conversion/blob/V.3.0/README.md)
 3. Clonar el repo ` git clone https://github.com/AAlbaB/Cloud_Conversion` y escribir el comando `cd Cloud_Conversion/Backend`
 4. Instalar el entorno virtual y activarlo mediante los siguientes comandos:
 - `python3 -m venv venv`
