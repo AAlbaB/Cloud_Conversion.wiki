@@ -1,4 +1,9 @@
-# SQL CLOUD
+# Pasos para la migración de la aplicación WEB a la nube pública
+En los siguientes pasos se encontrara el detalle de los pasos a seguir para que cada una de las instancias y recursos usados en GCP funcionen adecuadamente.
+
+**Nota:** Para visualizar correctamente el código de la aplicación, se debe visualizar el repositorio en el [Tag V.2.0](https://github.com/AAlbaB/Cloud_Conversion/tree/V.2.0)
+
+## SQL CLOUD
 1. Se crea una instancia de Cloud SQL **postgres-g4563** con la siguientes características:
 - CPU virtuales: 2
 - Memoria: 8 GB
@@ -10,7 +15,7 @@
 6. En la consola de PostgreSQL posible realizar operaciones mediante sentencias tipo SQL
 
 
-# NFS
+## NFS
 ### Server
 1. Se crea una nueva instancia  **file-server** con las siguientes características: 
 - Tipo de máquina: f1-micro
@@ -46,7 +51,7 @@
 17. Verificamos la lista de archivos del sistema compartidos mediante: `sudo df -h`
 
 
-# Worker
+## Worker
 1. Se  crea una nueva instancia **worker** con las siguientes características:
 - Tipo de máquina: f1-micro
 - Plataforma de CPU Intel Haswell
@@ -66,7 +71,7 @@
 7. En el caso del worker, redis debe estar escuchando en `redis://localhost:6379/0`
 8. Ejecutar celery con: `celery -A tareas worker -B -l info` 
 
-# Web Server
+## Web Server
 1. Se crear una nueva instancia **web-server** con las siguientes características:
 - Tipo de máquina: f1-micro
 - Plataforma de CPU Intel Haswell
@@ -107,7 +112,3 @@
 13. Ejecutamos los siguientes comandos 
 - `sudo ufw delete allow 5000`
 - `sudo ufw allow 'Nginx Full'`
-
-**Nota:** Para visualizar correctamente el código de la aplicación, se debe visualizar el repositorio en el [Tag V.2.0](https://github.com/AAlbaB/Cloud_Conversion/tree/V.2.0)
-
-
