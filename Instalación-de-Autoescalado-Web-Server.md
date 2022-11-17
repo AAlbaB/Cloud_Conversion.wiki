@@ -74,7 +74,7 @@ Se crea la plantilla de instancia **instance-template-misonube**, para que sirva
 - Para Firewalls se debe habilitar: Allow HTTP traffic y Allow HTTPS traffic
 - Network tags agregar: http-server y https-server
 - En la sección Access scopes: Seleccionar **Set Access for each API** y habilitar manualmente todo.
-- En la sección Management, Automation, se debe colocar el Script para la creación y configuración automática del Web Server, el cual se puede visualizar [AQUI]( https://github.com/AAlbaB/Cloud_Conversion/blob/main/Scripts/instancia.sh)
+- En la sección Management, Automation, se debe colocar el Script para la creación y configuración automática del Web Server, el cual se puede visualizar [AQUI](https://github.com/AAlbaB/Cloud_Conversion/blob/V.3.0/Scripts/instancia.sh)
 
 ## Instance Group
 Se crea el grupo de instancias **instance-group-misouniandes**:
