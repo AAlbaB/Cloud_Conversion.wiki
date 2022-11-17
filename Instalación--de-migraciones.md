@@ -6,11 +6,11 @@
 2. Al terminar de crear la instancia, nos conectamos a ella con el siguiente comando: `gcloud sql connect postgres-g4563 --user=postgres`, la contraseña que pide es la que ingresamos para crear la instancia. miso3465
 3. Creamos la nueva base de datos: `create database pruebas;`
 4. La conexión a la base de datos es: `postgresql://postgres:miso3456@34.69.148.169:5432/pruebas`
-5. "Importante" se debe habilitar la conexión a cualquier ip: `0.0.0.0/0`
-6. En la consola de postgres es posible realizar operaciones mediante sentencias tipo SQL
+5. "Importante" se debe habilitar la conexión a cualquier IP: `0.0.0.0/0`
+6. En la consola de PostgreSQL posible realizar operaciones mediante sentencias tipo SQL
 
 
-# NFS:
+# NFS
 ### Server
 1. Se crea una nueva instancia  **file-server** con las siguientes características: 
 - Tipo de máquina: f1-micro
@@ -37,8 +37,8 @@
 11. Ejecutamos: `sudo ufw allow from 0.0.0.0/0 to any port nfs`, en caso de no tener instalada ufw instalarla mediante el comando `sudo apt install ufw`
 12. Ejecutamos: `sudo ufw reload`
 13. Ejecutamos `sudo ufw status` para revisar  el estado de ufw y si los permisos fueron agregados 14. Ejecutamos `sudo chmod ugo+rwx /srv/{originales,convertido}` para dar permiso de escritura a los directorios
-### Cliente
 
+### Cliente
 15. Instalamos la libreria nfs: `sudo apt install nfs-common -y`
 16. Asignamos los directorios compartidos con nfs mendiante los siguientes commandos:
 - `sudo mount -t nfs 10.128.0.7:/srv/convertido /home/andres_tl172/Cloud_Conversion/Backend/files/convertido`
@@ -46,14 +46,14 @@
 17. Verificamos la lista de archivos del sistema compartidos mediante: `sudo df -h`
 
 
-# Worker:
+# Worker
 1. Se  crea una nueva instancia **worker** con las siguientes características:
 - Tipo de máquina: f1-micro
 - Plataforma de CPU Intel Haswell
 - Numero CPUs: 1
 - Almacenamiento: 10 GB
 - Memoria Ram: 614 MiB
-2. Ejecutamos las instalaciones que aparecen el [README.](https://github.com/AAlbaB/Cloud_Conversion#readme)
+2. Ejecutamos las instalaciones que aparecen el [README](https://github.com/AAlbaB/Cloud_Conversion/blob/V.2.0/README.md)
 3. Clonar el repo `https://github.com/AAlbaB/Cloud_Conversion` y pararse en Backend
 4. Instalar el entorno virtual y activarlo mediante los siguiente comandos:
 - `python3 -m venv venv`
@@ -74,7 +74,7 @@
 - Almacenamiento: 10 GB
 - Memoria Ram: 614 MiB
 
-2. Ejecutamos las instalaciones que aparecen el [README.](https://github.com/AAlbaB/Cloud_Conversion#readme)
+2. Ejecutamos las instalaciones que aparecen el [README](https://github.com/AAlbaB/Cloud_Conversion/blob/V.2.0/README.md)
 3. Clonar el repo `https://github.com/AAlbaB/Cloud_Conversion` y pararse en Backend
 4. Instalar el entorno virtual y activarlo mediante los siguiente comandos:
 - `python3 -m venv venv`
