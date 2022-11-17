@@ -59,8 +59,12 @@
 - `python3 -m venv venv`
 - `source venv/bin/activate`
 5. Instalar los requirements: `pip install -r requirements.txt`
-6. En el caso del worker, redis debe estar escuhando en redis://localhost:6379/0
-7. Ejecutar celery con: `celery -A tareas worker -l info`
+6. Se debe permitir que REDIS reciba tareas de otras instancias, por ello se debe realizar las siguientes configuraciones:
+- Editar el siguiente archivo: `sudo nano /etc/redis/redis.conf`
+- Se debe modificar: `bind 127.0.0.1` y cambiar por: `bind 0.0.0.0`
+- Se debe modificar: `protected-mode no`
+7. En el caso del worker, redis debe estar escuchando en `redis://localhost:6379/0`
+8. Ejecutar celery con: `celery -A tareas worker -B -l info` 
 
 # Web Server
 1. Se crear una nueva instancia **web-server** con las siguientes caracteristicas:
