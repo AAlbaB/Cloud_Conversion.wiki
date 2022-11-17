@@ -1,4 +1,4 @@
-# Despliegue Maquina Virtual:
+# Despliegue Maquina Virtual
 Se deben realizar los siguientes pasos para el despliegue de la maquina virtual
 
 1. Descargue la VM desde  el siguiente link: [Maquina Virtual](https://uniandes.sharepoint.com/:u:/s/EquipodeestudioMISO/EfASTO5VwCxHln0rYOpQkW4BEHy7b15iDFrGnx0Pw_F6oA?e=T3pI9I)
@@ -8,7 +8,9 @@ Se deben realizar los siguientes pasos para el despliegue de la maquina virtual
 5. Cree dos terminales más con el siguiente comando. `ctrl B C `
 6. Para cambiar entre terminales use el comando `ctrl B numero_de_terminal`
 7. Ejecute los siguientes comandos en la terminal especificada.
-    
+
+**Nota:** Para visualizar correctamente el código de la aplicación, se debe visualizar el repositorio en el [Tag V.1.0](https://github.com/AAlbaB/Cloud_Conversion/tree/V.1.0)
+
 ### Terminal  0
 	`sudo systemctl enable redis-server.service`
 	`redis-server`
