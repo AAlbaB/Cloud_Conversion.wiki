@@ -124,7 +124,9 @@ Se crea un balanceador de cargas **http-lb-webserver**:
 5. Hay un Dashboard para el comportamiento del balanceador de cargas
 ![Load Balancing](https://user-images.githubusercontent.com/98713358/202862603-3e6aa080-21ab-4327-82f0-79db7cb3c927.png)
 
-6. Hay un Dashboard para el comportameinto y uso del PUB/SUB
+6. Hay un Dashboard para el comportamiento y uso del PUB/SUB
+![image](https://user-images.githubusercontent.com/98713358/202929976-8cd2f89a-5022-4364-ae3f-075a7e589ff8.png)
+
 
 
 
