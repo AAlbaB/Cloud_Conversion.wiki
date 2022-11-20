@@ -1,7 +1,7 @@
 # Pasos para el escalamiento del Backend (Web Server y Worker)
 En los siguientes pasos se encontrará el detalle de los pasos a seguir para que cada una de las instancias y recursos usados en GCP funcionen adecuadamente.
 
-**Nota:** Para visualizar correctamente el código de la aplicación, se debe visualizar el repositorio en el [Tag V.4.0]()
+**Nota:** Para visualizar correctamente el código de la aplicación, se debe visualizar el repositorio en el [Tag V.4.0](https://github.com/AAlbaB/Cloud_Conversion/tree/V.4.0)
 
 ## Cloud SQL
 1. Se crea una instancia de Cloud SQL **postgres-8705** con las siguientes características:
@@ -68,9 +68,9 @@ Se creó una imagen de una instancia base, la cual utilizaremos más adelante pa
 - Network tags agregar: http-server y https-server
 - Dejamos los demás valores por defecto y creamos la instancia
 2. Al finalizar la creación de la instancia, entramos a ella por SSH
-3. Realizamos las instalaciones de todos los paquetes necesarios que se encuentran en el [README]()
+3. Realizamos las instalaciones de todos los paquetes necesarios que se encuentran en el [README](https://github.com/AAlbaB/Cloud_Conversion/blob/V.4.0/README.md)
 4. Para verificar que las instalaciones queden correctamente, se recomienda reiniciar la instancia
-5. Verificar en las propiedades de la instancia, en la seccion Storage, Boot disk que diga **Keep disk** en When deleting isntance
+5. Verificar en las propiedades de la instancia, en la seccion Storage, Boot disk que diga **Keep disk** en When deleting instance
 6. Verificado los pasos anteriores, se puede borrar la istancia creada
 7. En la sección Storage, Disk de Compute Engine, debería estar el disco de la instancia que creamos
 8. Vamos a la Images en Storage y creamos una nueva imagen **template-instance-image**, source Disk y seleccionamos el disco **template-instance** y los demás valores por defecto
@@ -89,7 +89,7 @@ Se crea la plantilla de instancia para el Web Server **instance-template-webserv
 - En la sección Access scopes: **Allow full access to all Cloud APIs**
 - Para Firewalls se debe habilitar: Allow HTTP traffic y Allow HTTPS traffic
 - Network tags agregar: http-server y https-server
-- En la sección Management, Automation, se debe colocar el Script para la creación y configuración automática del Web Server, el cual se puede visualizar [AQUI]() y para el caso del worker, se coloca el script del Worker [AQUI]()
+- En la sección Management, Automation, se debe colocar el Script para la creación y configuración automática del Web Server, el cual se puede visualizar [AQUI](https://github.com/AAlbaB/Cloud_Conversion/blob/V.4.0/Scripts/instancia.sh) y para el caso del worker, se coloca el script del Worker [AQUI](https://github.com/AAlbaB/Cloud_Conversion/blob/V.4.0/Scripts/worker.sh)
 - Los demás campos se dejan por defecto
 
 ## Instance Group
