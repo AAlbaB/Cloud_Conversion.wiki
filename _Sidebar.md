@@ -28,6 +28,6 @@
 * [Funcionamiento](Funcionamiento-entrega-cuatro)
 * [Arquitectura](Arquitectura-entrega-cuatro)
 * [Análisis de Capacidad](Análisis-de-capacidad-entrega-cuatro)
-* [Release V.4.0]()
+* [Release V.4.0](https://github.com/AAlbaB/Cloud_Conversion/releases/tag/V.4.0)
 * [Video sustentación](Video-sustentación-cuatro)
 
