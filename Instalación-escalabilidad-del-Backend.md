@@ -99,7 +99,7 @@ Se crea el grupo de instancias para el Web Server **instance-group-webserver** y
 - Para el Autoscaling seleccionamos: Autoscaling mode: On add and remove instances to the group, Mínimo de Instancias 2 y Máximo de instancias 3.
 - En Autoscaling metrics seleccionamos: CPU utilization: 60% (Default), para el grupo **instance-group-worker** se configura una nueva métrica: **Cloud Pub/Sub queue**, colocamos en topic y subscription la cola de tareas con la cual vamos a escalar las instancias y configuramos en 300 el número de mensajes para el cual comience a crear nuevas instancias
 - Cool down period: 60 segundos, este tiempo es el cual se demora en crear e instalar una nueva instancia hasta que este lista
-- En Autohealing, seleccionamos *http-basic-check** creado anteriormente con initial delay en 60 segundos
+- En Autohealing, seleccionamos **http-basic-check** creado anteriormente con initial delay en 60 segundos
 
 ## Load balancing
 Se crea un balanceador de cargas **http-lb-webserver**:
