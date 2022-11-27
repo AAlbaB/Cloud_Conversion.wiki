@@ -21,8 +21,8 @@ La configuración de este servicio se puede visualizar en la entrega [anterior](
 - Administrador de Pub/Sub
 - Administrador de almacenamiento
 
-## Autentique solicitudes a la API:
-Esta autenticación y permisos se debe hacer en donde este desplegado la cola de mensajería PUB/SUB, las bases de SQL y NoSQL y almacenamiento de archivos:
+## Autentique solicitudes a la API
+Esta autenticación y permisos se debe hacer en donde este desplegado la cola de mensajería PUB/SUB, las bases de SQL y NoSQL y almacenamiento de archivos, estos pasos se realizan desde el CLoud Shell de GCP:
 1. Definir una variable de entorno **PROJECT_ID**: `export PROJECT_ID=utility-subset-367815`, para visualizar todas las variables de entorno: `printenv | less`
 2. Cree una cuenta de servicio para acceder a las API de Google Cloud:
 ~~~
@@ -52,6 +52,7 @@ Este comando genera una clave de cuenta de servicio que se almacena en un archiv
 **Nota:** En caso de requerir más aplicaciones de App Engine, se debe tener en cuenta que la llave de acceso **key.json** debe estar en la ruta: `/home/${USER}/Cloud_Conversion/Backend/key.json`. De tener inconvenientes con la autenticación, se debe hacer los pasos del [README]() y colocar en el archivo `key.json` la llave generada.
 
 ## Obtener aplicación y ejecutar Localmente
+Estos pasos se realizan desde el CLoud Shell de GCP:
 1. Se debe verificar la instalación del software que se encuentra en el archivo [README]()
 2. Se debe obetener el código con: `git clone https://github.com/AAlbaB/Cloud_Conversion.git`
 3. Cambiar el directorio a: `cd Cloud_Conversion/Backend`
@@ -60,7 +61,7 @@ Este comando genera una clave de cuenta de servicio que se almacena en un archiv
 6. Instalamos las dependencias del proyecto desde el requirements: `pip install -r requirements.txt`
 7. Para ejecutar de forma local simplemente usamos el comando: `python3 app.py` o `python3 tareas.py`
 
-## Crear App Engine:
+## Crear App Engine
 La app se puede desplegar desde cualquier otro proyecto usando las llaves de accesos creadas anteriormente:
 1. Creamos la app con: `gcloud app create` y seleccionamos de región: `us-west4`<br>
 **Nota:** Se tiene que tener mucho cuidado en donde se crea la app, ya que una vez creada no es posible cambiar de región y la única forma de editar o borrar la App es borrando todo el proyecto.
