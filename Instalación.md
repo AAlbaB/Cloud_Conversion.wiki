@@ -12,16 +12,22 @@ Se deben realizar los siguientes pasos para el despliegue de la maquina virtual
 **Nota:** Para visualizar correctamente el código de la aplicación, se debe visualizar el repositorio en el [Tag V.1.0](https://github.com/AAlbaB/Cloud_Conversion/tree/V.1.0)
 
 ### Terminal  0
-	`sudo systemctl enable redis-server.service`
-	`redis-server`
+~~~
+sudo systemctl enable redis-server.service`
+redis-server
+~~~
 
 ### Terminal 1
-	`cd Cloud_Conversion/Backend`    
-	`source lab-flask/bin/activate`
-	`celery -A tareas worker -l info`
+~~~
+cd Cloud_Conversion/Backend    
+source lab-flask/bin/activate
+celery -A tareas worker -l info
+~~~
 
 ### Terminal 2
-	`ip a`  para conocer la ip a la cual conectarse una vez el servidor es corriendo. 
-	`cd Cloud_Conversion/Backend`   
-	`source lab-flask/bin/activate`
-	`gunicorn --bind 0.0.0.0:5000 wsgi:app`
+~~~
+ip a  para conocer la ip a la cual conectarse una vez el servidor es corriendo. 
+cd Cloud_Conversion/Backend   
+source lab-flask/bin/activate
+gunicorn --bind 0.0.0.0:5000 wsgi:app
+~~~
