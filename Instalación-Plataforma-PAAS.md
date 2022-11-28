@@ -37,7 +37,7 @@ gcloud projects add-iam-policy-binding ${PROJECT_ID} \
 --role roles/owner
 ~~~
 
-4. Se deben otorgar permisos adicionales a la cuenta anterior para PUB/SUB y Storage, el mismo comando del punto 3 pero se reemplaza por: `--role roles/pubsub.admin`, `--role roles/storage.admin` y `--role roles/serviceusage.serviceUsageAdmin`, u otra alternativa es ingresando a IAM y otorgar los permisos de **Administrador de PUB/SUB**, **Administrador de almacenamiento** y **Administrador de Service Usage**
+4. Se deben otorgar permisos adicionales a la cuenta anterior para PUB/SUB, Storage y Service Usage, el mismo comando del punto 3 pero se reemplaza por: `--role roles/pubsub.admin`, `--role roles/storage.admin` y `--role roles/serviceusage.serviceUsageAdmin`, u otra alternativa es ingresando a IAM y otorgar los permisos de **Administrador de PUB/SUB**, **Administrador de almacenamiento** y **Administrador de Service Usage**
 
 5. Después de crear su cuenta de servicio, cree una clave para ella:
 ~~~
@@ -66,7 +66,7 @@ La app se puede desplegar desde cualquier otro proyecto usando las llaves de acc
 1. Creamos la app con: `gcloud app create` y seleccionamos de región: `us-west4`<br>
 **Nota:** Se tiene que tener mucho cuidado en donde se crea la app, ya que una vez creada no es posible cambiar de región y la única forma de editar o borrar la App es borrando todo el proyecto.
 2. Debemos estar en la carpeta Backend, y tener el archivo de configuración **app.yaml** y **tareas.yaml** que serán los que tiene las instrucciones para desplegar la app, lo ejecutamos con: `gcloud app deploy ~/Cloud_Conversion/Backend/app.yaml` y `gcloud app deploy ~/Cloud_Conversion/Backend/tareas.yaml`<br>
-**Nota:** Para tener más información de los archivos´, verificar el código de la [app]() y el código del [worker](), este último utiliza un contenedor [Docker](), debido a que requiere instalaciones adicionales para su funcionamientos y Python no las tiene.
+**Nota:** Para tener más información de los archivos, verificar el código de la [app]() y el código del [worker](), este último utiliza un contenedor [Docker](), debido a que requiere instalaciones adicionales para su funcionamiento.
 3. Antes de comenzar a desplegar la aplicación nos muestra un resumen de todo y si está todo bien damos: Y
 4. El proceso de despliegue puede tomar algunos minutos
 5. Al finalizar con exito, nos dirá la URL de despliegue de la app. En el caso del Web Service: `https://cloud-conversion-13822.wn.r.appspot.com` y en el caso del Worker: `https://modular-glider-365915.wn.r.appspot.com`. También se puede visualizar con: `gcloud app browse`
