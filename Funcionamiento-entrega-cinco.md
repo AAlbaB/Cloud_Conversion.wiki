@@ -12,4 +12,4 @@ La documentación de las colecciones se puede revisar en la siguiente URL [Colec
 6. Actualizar una tarea específica: PUT ```/api/tasks/<int:id_task>```
 7. Eliminar una tarea específica: DELETE ```/api/tasks/<int:id_task>```
 8. Descargar un archivo GET ```/api/files/<string:fileName>```
-9. Para obtener mayor información ver [Collections](https://github.com/AAlbaB/Cloud_Conversion/blob/main/Collections/Coleccion_Gupo18.postman_collection.json) y [Entornos](https://github.com/AAlbaB/Cloud_Conversion/blob/main/Collections/workspace.postman_globals.json)
+9. Para obtener mayor información ver [Collections](https://github.com/AAlbaB/Cloud_Conversion/blob/V.5.0/Collections/Coleccion_Gupo18.postman_collection.json) y [Entornos](https://github.com/AAlbaB/Cloud_Conversion/blob/V.5.0/Collections/workspace.postman_globals.json)
