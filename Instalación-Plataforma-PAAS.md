@@ -1,7 +1,7 @@
 # Pasos para la migración de una aplicación WEB a una plataforma PAAS en la Nube Pública
 En los siguientes pasos se encontrará el detalle de los pasos a seguir para que cada una de las instancias y recursos usados en GCP funcionen adecuadamente.
 
-**Nota:** Para visualizar correctamente el código de la aplicación, se debe visualizar el repositorio en el [Tag V.5.0]()
+**Nota:** Para visualizar correctamente el código de la aplicación, se debe visualizar el repositorio en el [Tag V.5.0](https://github.com/AAlbaB/Cloud_Conversion/tree/V.5.0)
 
 ## Cloud SQL
 La configuración de este servicio se puede visualizar en la entrega [anterior](https://github.com/AAlbaB/Cloud_Conversion/wiki/Instalaci%C3%B3n-escalabilidad-del-Backend#cloud-sql)
@@ -49,15 +49,15 @@ Este comando genera una clave de cuenta de servicio que se almacena en un archiv
 6. Use la ruta absoluta de la clave generada a fin de determinar una variable de entorno para su clave de cuenta de servicio:<br>
 `export GOOGLE_APPLICATION_CREDENTIALS="/home/${USER}/key.json"`
 
-**Nota:** En caso de requerir más aplicaciones de App Engine, se debe tener en cuenta que la llave de acceso **key.json** debe estar en la ruta: `/home/${USER}/Cloud_Conversion/Backend/key.json`. De tener inconvenientes con la autenticación, se debe hacer los pasos del [README]() y colocar en el archivo `key.json` la llave generada.
+**Nota:** En caso de requerir más aplicaciones de App Engine, se debe tener en cuenta que la llave de acceso **key.json** debe estar en la ruta: `/home/${USER}/Cloud_Conversion/Backend/key.json`. De tener inconvenientes con la autenticación, se debe hacer los pasos del [README](https://github.com/AAlbaB/Cloud_Conversion/blob/V.5.0/README.md#autenticarse-con-gcloud) y colocar en el archivo `key.json` la llave generada.
 
 ## Obtener aplicación y ejecutar Localmente
 Estos pasos se realizan desde el Cloud Shell de GCP:
-1. Se debe verificar la instalación del software que se encuentra en el archivo [README]()
-2. Se debe obetener el código con: `git clone https://github.com/AAlbaB/Cloud_Conversion.git`
+1. Se debe verificar la instalación del software que se encuentra en el archivo [README](https://github.com/AAlbaB/Cloud_Conversion/blob/V.5.0/README.md#instalaciones-ubuntu)
+2. Se debe obtener el código con: `git clone https://github.com/AAlbaB/Cloud_Conversion.git`
 3. Cambiar el directorio a: `cd Cloud_Conversion/Backend`
 4. Crea un entorno virtual de python: `python3 -m venv venv`
-5. Ingresamo y activamos el entorno virtual: `source venv/bin/activate`
+5. Ingresamos y activamos el entorno virtual: `source venv/bin/activate`
 6. Instalamos las dependencias del proyecto desde el requirements: `pip install -r requirements.txt`
 7. Para ejecutar de forma local simplemente usamos el comando: `python3 app.py` o `python3 tareas.py`
 
@@ -66,10 +66,10 @@ La app se puede desplegar desde cualquier otro proyecto usando las llaves de acc
 1. Creamos la app con: `gcloud app create` y seleccionamos de región: `us-west4`<br>
 **Nota:** Se tiene que tener mucho cuidado en donde se crea la app, ya que una vez creada no es posible cambiar de región y la única forma de editar o borrar la App es borrando todo el proyecto.
 2. Debemos estar en la carpeta Backend, y tener el archivo de configuración **app.yaml** y **tareas.yaml** que serán los que tiene las instrucciones para desplegar la app, lo ejecutamos con: `gcloud app deploy ~/Cloud_Conversion/Backend/app.yaml` y `gcloud app deploy ~/Cloud_Conversion/Backend/tareas.yaml`<br>
-**Nota:** Para tener más información de los archivos, verificar el código de la [app]() y el código del [worker](), este último utiliza un contenedor [Docker](), debido a que requiere instalaciones adicionales para su funcionamiento.
+**Nota:** Para tener más información de los archivos, verificar el código de la [app](https://github.com/AAlbaB/Cloud_Conversion/blob/V.5.0/Backend/app.yaml) y el código del [worker](https://github.com/AAlbaB/Cloud_Conversion/blob/V.5.0/Backend/tareas.yaml), este último utiliza un contenedor [Docker](https://github.com/AAlbaB/Cloud_Conversion/blob/V.5.0/Backend/Dockerfile), debido a que requiere instalaciones adicionales para su funcionamiento.
 3. Antes de comenzar a desplegar la aplicación nos muestra un resumen de todo y si está todo bien damos: Y
 4. El proceso de despliegue puede tomar algunos minutos
-5. Al finalizar con exito, nos dirá la URL de despliegue de la app. En el caso del Web Service: `https://cloud-conversion-13822.wn.r.appspot.com` y en el caso del Worker: `https://modular-glider-365915.wn.r.appspot.com`. También se puede visualizar con: `gcloud app browse`
+5. Al finalizar con éxito, nos dirá la URL de despliegue de la app. En el caso del Web Service: `https://cloud-conversion-13822.wn.r.appspot.com` y en el caso del Worker: `https://modular-glider-365915.wn.r.appspot.com`. También se puede visualizar con: `gcloud app browse`
 6. Las peticiones se deben realizar a la URL del Web Service, debido a que el Worker solo funciona cuando llegan peticiones del Web Service
 
 ## Cloud monitoring
